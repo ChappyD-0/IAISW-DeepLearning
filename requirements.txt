@@ -1,0 +1,11 @@
+# PyTorch is used instead of TensorFlow because TF does not yet support Python 3.14.
+# Install PyTorch following the official guide at https://pytorch.org/get-started/locally/
+# (select your OS, package manager, Python version, and CUDA version).
+# The remaining packages install normally via pip.
+
+torch
+torchvision
+scikit-learn
+matplotlib
+pillow
+numpy

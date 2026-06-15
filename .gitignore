@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyTorch model weights
+*.pth
+*.pt
+*.ckpt
+
+# Dataset
+Data/
+
+# Test images / scratch files
+Prueba/
+*~
+
+# Generated outputs
+training_curves.png
+*.png
+*.jpg
+*.jpeg
+
+# VS Code
+.vscode/
